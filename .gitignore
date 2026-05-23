@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/raw/*.csv
+data/processed/*.csv
+.vscode/
+*.pyc
+instrucciones.txt
+docs/tokenized_access_logs.csv
